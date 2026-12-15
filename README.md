@@ -1,9 +1,9 @@
 # Hola, sobre mi (Joscom Robotics) 👋
 
-Especialista en **Ciencia de Datos**, **Inteligencia de Negocios (BI)** y **Automatización de Procesos** con sede en México. Comparto recursos, scripts y tutoriales gratuitos enfocados en el análisis de datos y desarrollo de software.
+Especialista en **Inteligencia de Negocios (BI)**, **Ciencia de Datos** y **Automatización de Procesos** con sede en México. Comparto recursos, scripts y tutoriales gratuitos enfocados en el análisis de datos y desarrollo de software.
 
 ### 🛠️ Tecnologías y Herramientas
-* **Lenguajes:** Python, R, SQL, C#, VBA (Macros en Excel)
+* **Lenguajes:** Python, R, SQL, C, VBA (Macros en Excel)
 * **Visualización y BI:** Tableau, Power BI
 * **Entornos:** Posit Cloud, Git / GitHub
 
